@@ -1,0 +1,12 @@
+# 原始数据不上传（授权限制），只保留本地
+data/*
+!data/README.md
+
+# 临时文件与宏工作簿
+~$*
+*.xlsm
+
+# 系统与缓存
+__pycache__/
+*.pyc
+.DS_Store
